@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Entertainment Physics | Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .login-box{
+            background:#ffffff;
+            width:350px;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+            text-align:center;
+        }
+
+        .login-box h1{
+            margin-bottom:5px;
+            color:#203a43;
+        }
+
+        .login-box p{
+            margin-bottom:20px;
+            color:#555;
+            font-size:14px;
+        }
+
+        .login-box input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:5px;
+            font-size:15px;
+        }
+
+        .login-box button{
+            width:100%;
+            padding:12px;
+            background:#203a43;
+            border:none;
+            color:#fff;
+            font-size:16px;
+            border-radius:5px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .login-box button:hover{
+            background:#0f2027;
+        }
+
+        .extra-links{
+            margin-top:15px;
+            font-size:13px;
+        }
+
+        .extra-links a{
+            color:#203a43;
+            text-decoration:none;
+            margin:0 5px;
+        }
+
+        .extra-links a:hover{
+            text-decoration:underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+        <h1>Entertainment Physics</h1>
+        <p>Student / Admin Login</p>
+
+        <form>
+            <input type="text" placeholder="Enter Username" required>
+            <input type="password" placeholder="Enter Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <div class="extra-links">
+            <a href="forgotten_password.html">Forgot Password?</a> |
+            <a href="regestraition.html">New Registration</a>
+        </div>
+    </div>
+
+</body>
+</html>
